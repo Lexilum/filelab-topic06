@@ -1,0 +1,25 @@
+[Unit]
+Description=FileLab 06 job worker
+After=network.target
+
+[Service]
+Type=simple
+User=filelab
+Group=filelab
+WorkingDirectory=/opt/filelab
+EnvironmentFile=/etc/filelab/filelab.env
+ExecStart=/opt/filelab/.venv/bin/python -B /opt/filelab/worker.py
+StateDirectory=filelab
+StateDirectoryMode=0750
+UMask=0027
+KillMode=control-group
+Restart=on-failure
+RestartSec=1s
+TimeoutStopSec=10s
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,575 @@
+{
+  "runtime": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "url": "http://127.0.0.1:18066",
+    "date": "2026-12-12T14:00:51.948964+03:00"
+  },
+  "health": {
+    "status": "ok",
+    "version": "1.0.0",
+    "topic": "06"
+  },
+  "primary": {
+    "job": {
+      "id": "70d2b37d-fb73-4d82-9572-5f2d9c908932",
+      "state": "succeeded",
+      "createdAt": "2026-12-12T11:00:52.196Z",
+      "startedAt": "2026-12-12T11:00:52.235Z",
+      "finishedAt": "2026-12-12T11:00:53.945Z",
+      "params": {},
+      "files": [
+        {
+          "name": "primary.png",
+          "size": 73
+        },
+        {
+          "name": "regions.json",
+          "size": 43
+        }
+      ],
+      "error": null,
+      "results": [
+        {
+          "name": "report.json",
+          "size": 106,
+          "url": "/api/jobs/70d2b37d-fb73-4d82-9572-5f2d9c908932/results/report.json"
+        },
+        {
+          "name": "redacted.png",
+          "size": 77,
+          "url": "/api/jobs/70d2b37d-fb73-4d82-9572-5f2d9c908932/results/redacted.png"
+        }
+      ],
+      "summary": {
+        "regionCount": 1,
+        "coveredPixels": 4,
+        "unchangedPixels": 12,
+        "width": 4,
+        "height": 4
+      }
+    },
+    "report": {
+      "regionCount": 1,
+      "coveredPixels": 4,
+      "unchangedPixels": 12,
+      "width": 4,
+      "height": 4
+    },
+    "png_sha256": "1867ba2f71559002142f39178384d44c4c45739788a707960935ac25552061d6",
+    "inputs_verified": true
+  },
+  "duplicate": {
+    "job": {
+      "id": "9f81b8fc-2a49-46ef-a54f-46d2b1dee446",
+      "state": "succeeded",
+      "createdAt": "2026-12-12T11:00:54.040Z",
+      "startedAt": "2026-12-12T11:00:54.068Z",
+      "finishedAt": "2026-12-12T11:00:55.430Z",
+      "params": {},
+      "files": [
+        {
+          "name": "duplicate.png",
+          "size": 73
+        },
+        {
+          "name": "regions.json",
+          "size": 86
+        }
+      ],
+      "error": null,
+      "results": [
+        {
+          "name": "report.json",
+          "size": 106,
+          "url": "/api/jobs/9f81b8fc-2a49-46ef-a54f-46d2b1dee446/results/report.json"
+        },
+        {
+          "name": "redacted.png",
+          "size": 77,
+          "url": "/api/jobs/9f81b8fc-2a49-46ef-a54f-46d2b1dee446/results/redacted.png"
+        }
+      ],
+      "summary": {
+        "regionCount": 2,
+        "coveredPixels": 4,
+        "unchangedPixels": 12,
+        "width": 4,
+        "height": 4
+      }
+    },
+    "report": {
+      "regionCount": 2,
+      "coveredPixels": 4,
+      "unchangedPixels": 12,
+      "width": 4,
+      "height": 4
+    },
+    "png_sha256": "1867ba2f71559002142f39178384d44c4c45739788a707960935ac25552061d6",
+    "inputs_verified": true
+  },
+  "overlap": {
+    "job": {
+      "id": "7fac3080-91b7-4a85-9bb0-df9eb8e587c4",
+      "state": "succeeded",
+      "createdAt": "2026-12-12T11:00:55.601Z",
+      "startedAt": "2026-12-12T11:00:55.680Z",
+      "finishedAt": "2026-12-12T11:00:56.927Z",
+      "params": {},
+      "files": [
+        {
+          "name": "overlap.png",
+          "size": 73
+        },
+        {
+          "name": "regions.json",
+          "size": 86
+        }
+      ],
+      "error": null,
+      "results": [
+        {
+          "name": "report.json",
+          "size": 105,
+          "url": "/api/jobs/7fac3080-91b7-4a85-9bb0-df9eb8e587c4/results/report.json"
+        },
+        {
+          "name": "redacted.png",
+          "size": 79,
+          "url": "/api/jobs/7fac3080-91b7-4a85-9bb0-df9eb8e587c4/results/redacted.png"
+        }
+      ],
+      "summary": {
+        "regionCount": 2,
+        "coveredPixels": 7,
+        "unchangedPixels": 9,
+        "width": 4,
+        "height": 4
+      }
+    },
+    "report": {
+      "regionCount": 2,
+      "coveredPixels": 7,
+      "unchangedPixels": 9,
+      "width": 4,
+      "height": 4
+    },
+    "png_sha256": "15b5a8f4c9cb03299dd00fc674c4ba78b334483b733b155af5aae12253cd564b",
+    "inputs_verified": true
+  },
+  "whole_image": {
+    "job": {
+      "id": "04c35caa-7c1f-479e-9f51-e7960e27c3c6",
+      "state": "succeeded",
+      "createdAt": "2026-12-12T11:00:57.089Z",
+      "startedAt": "2026-12-12T11:00:57.118Z",
+      "finishedAt": "2026-12-12T11:00:58.902Z",
+      "params": {},
+      "files": [
+        {
+          "name": "whole_image.png",
+          "size": 73
+        },
+        {
+          "name": "regions.json",
+          "size": 43
+        }
+      ],
+      "error": null,
+      "results": [
+        {
+          "name": "report.json",
+          "size": 106,
+          "url": "/api/jobs/04c35caa-7c1f-479e-9f51-e7960e27c3c6/results/report.json"
+        },
+        {
+          "name": "redacted.png",
+          "size": 69,
+          "url": "/api/jobs/04c35caa-7c1f-479e-9f51-e7960e27c3c6/results/redacted.png"
+        }
+      ],
+      "summary": {
+        "regionCount": 1,
+        "coveredPixels": 16,
+        "unchangedPixels": 0,
+        "width": 4,
+        "height": 4
+      }
+    },
+    "report": {
+      "regionCount": 1,
+      "coveredPixels": 16,
+      "unchangedPixels": 0,
+      "width": 4,
+      "height": 4
+    },
+    "png_sha256": "d6325bd24a66141e9be518d303852fab10d39cbbf9ed21765cd7e771d51fc5c3",
+    "inputs_verified": true
+  },
+  "empty_regions": {
+    "job": {
+      "id": "0a889d9d-d84b-4f51-9c72-3ac214c04c8f",
+      "state": "succeeded",
+      "createdAt": "2026-12-12T11:00:59.037Z",
+      "startedAt": "2026-12-12T11:00:59.131Z",
+      "finishedAt": "2026-12-12T11:01:00.357Z",
+      "params": {},
+      "files": [
+        {
+          "name": "empty_regions.png",
+          "size": 73
+        },
+        {
+          "name": "regions.json",
+          "size": 2
+        }
+      ],
+      "error": null,
+      "results": [
+        {
+          "name": "report.json",
+          "size": 106,
+          "url": "/api/jobs/0a889d9d-d84b-4f51-9c72-3ac214c04c8f/results/report.json"
+        },
+        {
+          "name": "redacted.png",
+          "size": 73,
+          "url": "/api/jobs/0a889d9d-d84b-4f51-9c72-3ac214c04c8f/results/redacted.png"
+        }
+      ],
+      "summary": {
+        "regionCount": 0,
+        "coveredPixels": 0,
+        "unchangedPixels": 16,
+        "width": 4,
+        "height": 4
+      }
+    },
+    "report": {
+      "regionCount": 0,
+      "coveredPixels": 0,
+      "unchangedPixels": 16,
+      "width": 4,
+      "height": 4
+    },
+    "png_sha256": "3fd6e6be528c182d768563a63b65ac5a70d022149a01eeeaaa30396d75f426e0",
+    "inputs_verified": true
+  },
+  "rgb16_already_black": {
+    "job": {
+      "id": "804def8b-df13-4b1a-8e40-ddff390f568a",
+      "state": "succeeded",
+      "createdAt": "2026-12-12T11:01:00.536Z",
+      "startedAt": "2026-12-12T11:01:00.551Z",
+      "finishedAt": "2026-12-12T11:01:02.306Z",
+      "params": {},
+      "files": [
+        {
+          "name": "rgb16_already_black.png",
+          "size": 74
+        },
+        {
+          "name": "regions.json",
+          "size": 43
+        }
+      ],
+      "error": null,
+      "results": [
+        {
+          "name": "report.json",
+          "size": 105,
+          "url": "/api/jobs/804def8b-df13-4b1a-8e40-ddff390f568a/results/report.json"
+        },
+        {
+          "name": "redacted.png",
+          "size": 74,
+          "url": "/api/jobs/804def8b-df13-4b1a-8e40-ddff390f568a/results/redacted.png"
+        }
+      ],
+      "summary": {
+        "regionCount": 1,
+        "coveredPixels": 1,
+        "unchangedPixels": 1,
+        "width": 2,
+        "height": 1
+      }
+    },
+    "report": {
+      "regionCount": 1,
+      "coveredPixels": 1,
+      "unchangedPixels": 1,
+      "width": 2,
+      "height": 1
+    },
+    "png_sha256": "30c092e2ecc014f2f84ed5f4a6a1a8d540b844103b29d09e322069c77748c4a0",
+    "inputs_verified": true
+  },
+  "out_of_bounds": {
+    "id": "2a17bc14-db07-45bd-a7a3-1be302a87ef3",
+    "state": "failed",
+    "createdAt": "2026-12-12T11:01:02.506Z",
+    "startedAt": "2026-12-12T11:01:02.572Z",
+    "finishedAt": "2026-12-12T11:01:04.353Z",
+    "params": {},
+    "files": [
+      {
+        "name": "out_of_bounds.png",
+        "size": 73
+      },
+      {
+        "name": "regions.json",
+        "size": 86
+      }
+    ],
+    "error": {
+      "code": "region_out_of_bounds",
+      "message": "Область № 2 выходит за границы изображения."
+    },
+    "results": []
+  },
+  "negative_x": {
+    "id": "faaa62dd-7954-4fd7-8f08-d68469e56f4b",
+    "state": "failed",
+    "createdAt": "2026-12-12T11:01:04.435Z",
+    "startedAt": "2026-12-12T11:01:04.485Z",
+    "finishedAt": "2026-12-12T11:01:06.573Z",
+    "params": {},
+    "files": [
+      {
+        "name": "negative_x.png",
+        "size": 73
+      },
+      {
+        "name": "regions.json",
+        "size": 37
+      }
+    ],
+    "error": {
+      "code": "region_out_of_bounds",
+      "message": "Область № 1 выходит за границы изображения."
+    },
+    "results": []
+  },
+  "zero_width": {
+    "id": "c0c79bc0-be7b-4987-a99c-7fd7a9012a5c",
+    "state": "failed",
+    "createdAt": "2026-12-12T11:01:06.611Z",
+    "startedAt": "2026-12-12T11:01:06.696Z",
+    "finishedAt": "2026-12-12T11:01:06.962Z",
+    "params": {},
+    "files": [
+      {
+        "name": "zero_width.png",
+        "size": 73
+      },
+      {
+        "name": "regions.json",
+        "size": 36
+      }
+    ],
+    "error": {
+      "code": "invalid_region",
+      "message": "Область № 1: ширина и высота должны быть положительными."
+    },
+    "results": []
+  },
+  "boolean_x": {
+    "id": "fd182a21-b10f-4507-8909-bee59903c957",
+    "state": "failed",
+    "createdAt": "2026-12-12T11:01:06.995Z",
+    "startedAt": "2026-12-12T11:01:07.000Z",
+    "finishedAt": "2026-12-12T11:01:07.254Z",
+    "params": {},
+    "files": [
+      {
+        "name": "boolean_x.png",
+        "size": 73
+      },
+      {
+        "name": "regions.json",
+        "size": 39
+      }
+    ],
+    "error": {
+      "code": "invalid_region",
+      "message": "Область № 1: x, y, width, height должны быть целыми числами."
+    },
+    "results": []
+  },
+  "fractional_y": {
+    "id": "a79994b5-711f-485c-aebe-2bf7d5114fd6",
+    "state": "failed",
+    "createdAt": "2026-12-12T11:01:07.378Z",
+    "startedAt": "2026-12-12T11:01:07.407Z",
+    "finishedAt": "2026-12-12T11:01:08.310Z",
+    "params": {},
+    "files": [
+      {
+        "name": "fractional_y.png",
+        "size": 73
+      },
+      {
+        "name": "regions.json",
+        "size": 38
+      }
+    ],
+    "error": {
+      "code": "invalid_region",
+      "message": "Область № 1: x, y, width, height должны быть целыми числами."
+    },
+    "results": []
+  },
+  "bad_json": {
+    "id": "4568e8ed-f562-4921-a8f6-86100348983f",
+    "state": "failed",
+    "createdAt": "2026-12-12T11:01:08.434Z",
+    "startedAt": "2026-12-12T11:01:08.516Z",
+    "finishedAt": "2026-12-12T11:01:10.016Z",
+    "params": {},
+    "files": [
+      {
+        "name": "bad_json.png",
+        "size": 73
+      },
+      {
+        "name": "regions.json",
+        "size": 1
+      }
+    ],
+    "error": {
+      "code": "invalid_regions",
+      "message": "regions.json должен содержать корректный JSON."
+    },
+    "results": []
+  },
+  "duplicate_json_key": {
+    "id": "df4bcea3-d2c3-4cdc-9dfd-cc29119b386b",
+    "state": "failed",
+    "createdAt": "2026-12-12T11:01:10.166Z",
+    "startedAt": "2026-12-12T11:01:10.224Z",
+    "finishedAt": "2026-12-12T11:01:11.060Z",
+    "params": {},
+    "files": [
+      {
+        "name": "duplicate_json_key.png",
+        "size": 73
+      },
+      {
+        "name": "regions.json",
+        "size": 42
+      }
+    ],
+    "error": {
+      "code": "invalid_regions",
+      "message": "regions.json должен содержать корректный JSON."
+    },
+    "results": []
+  },
+  "wrong_format": {
+    "id": "2267b5f6-17ab-4401-864a-1917aa770a73",
+    "state": "failed",
+    "createdAt": "2026-12-12T11:01:11.119Z",
+    "startedAt": "2026-12-12T11:01:11.132Z",
+    "finishedAt": "2026-12-12T11:01:12.388Z",
+    "params": {},
+    "files": [
+      {
+        "name": "wrong_format.png",
+        "size": 7
+      },
+      {
+        "name": "regions.json",
+        "size": 68
+      }
+    ],
+    "error": {
+      "code": "invalid_image",
+      "message": "Ожидается изображение PNG."
+    },
+    "results": []
+  },
+  "damaged_png": {
+    "id": "81010778-6d08-494c-8671-dde26715269f",
+    "state": "failed",
+    "createdAt": "2026-12-12T11:01:12.500Z",
+    "startedAt": "2026-12-12T11:01:12.541Z",
+    "finishedAt": "2026-12-12T11:01:13.390Z",
+    "params": {},
+    "files": [
+      {
+        "name": "damaged_png.png",
+        "size": 38
+      },
+      {
+        "name": "regions.json",
+        "size": 68
+      }
+    ],
+    "error": {
+      "code": "invalid_image",
+      "message": "Структура входного PNG повреждена."
+    },
+    "results": []
+  },
+  "bad_parameter": {
+    "error": {
+      "code": "invalid_params",
+      "message": "Для темы 06 параметры задаются пустым объектом {}."
+    }
+  },
+  "upload_limit": {
+    "error": {
+      "code": "file_too_large",
+      "message": "Лимит PNG — 10 МиБ, JSON — 1 МиБ."
+    }
+  },
+  "after_invalid": {
+    "job": {
+      "id": "780c8eee-6b91-44b4-a1b5-abd491ca70b5",
+      "state": "succeeded",
+      "createdAt": "2026-12-12T11:01:13.560Z",
+      "startedAt": "2026-12-12T11:01:13.647Z",
+      "finishedAt": "2026-12-12T11:01:15.110Z",
+      "params": {},
+      "files": [
+        {
+          "name": "after_invalid.png",
+          "size": 73
+        },
+        {
+          "name": "regions.json",
+          "size": 43
+        }
+      ],
+      "error": null,
+      "results": [
+        {
+          "name": "report.json",
+          "size": 106,
+          "url": "/api/jobs/780c8eee-6b91-44b4-a1b5-abd491ca70b5/results/report.json"
+        },
+        {
+          "name": "redacted.png",
+          "size": 77,
+          "url": "/api/jobs/780c8eee-6b91-44b4-a1b5-abd491ca70b5/results/redacted.png"
+        }
+      ],
+      "summary": {
+        "regionCount": 1,
+        "coveredPixels": 4,
+        "unchangedPixels": 12,
+        "width": 4,
+        "height": 4
+      }
+    },
+    "report": {
+      "regionCount": 1,
+      "coveredPixels": 4,
+      "unchangedPixels": 12,
+      "width": 4,
+      "height": 4
+    },
+    "png_sha256": "1867ba2f71559002142f39178384d44c4c45739788a707960935ac25552061d6",
+    "inputs_verified": true
+  }
+}

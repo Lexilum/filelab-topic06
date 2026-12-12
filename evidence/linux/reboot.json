@@ -1,0 +1,58 @@
+{
+  "boot_before": "9c6a45c3-530c-4c70-9063-91010c2af5ee",
+  "completed_job": "1d11e5c6-e166-40d6-b6aa-c9ef2421483a",
+  "queued_job": "a4ac4180-1e86-4a4a-95a1-2df09fe278d6",
+  "png_sha256_before": "1867ba2f71559002142f39178384d44c4c45739788a707960935ac25552061d6",
+  "boot_after": "315d6d41-bcb4-4f4c-92cd-ca3c67f5f72b",
+  "png_sha256_after": "1867ba2f71559002142f39178384d44c4c45739788a707960935ac25552061d6",
+  "health": {
+    "status": "ok",
+    "version": "1.0.0",
+    "topic": "06"
+  },
+  "services": [
+    "active",
+    "active",
+    "active",
+    "active"
+  ],
+  "queued_job_after": {
+    "id": "a4ac4180-1e86-4a4a-95a1-2df09fe278d6",
+    "state": "succeeded",
+    "createdAt": "2026-12-12T11:14:39.514Z",
+    "startedAt": "2026-12-12T11:15:20.751Z",
+    "finishedAt": "2026-12-12T11:15:21.785Z",
+    "params": {},
+    "files": [
+      {
+        "name": "queued-before-reboot.png",
+        "size": 73
+      },
+      {
+        "name": "regions.json",
+        "size": 68
+      }
+    ],
+    "error": null,
+    "results": [
+      {
+        "name": "report.json",
+        "size": 99,
+        "url": "/api/jobs/a4ac4180-1e86-4a4a-95a1-2df09fe278d6/results/report.json"
+      },
+      {
+        "name": "redacted.png",
+        "size": 77,
+        "url": "/api/jobs/a4ac4180-1e86-4a4a-95a1-2df09fe278d6/results/redacted.png"
+      }
+    ],
+    "summary": {
+      "regionCount": 1,
+      "coveredPixels": 4,
+      "unchangedPixels": 12,
+      "width": 4,
+      "height": 4
+    }
+  },
+  "os": "Ubuntu 24.04.5 LTS"
+}

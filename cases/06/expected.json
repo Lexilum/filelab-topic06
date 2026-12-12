@@ -1,0 +1,9 @@
+{
+  "topic": "06",
+  "scope": "Контрольные факты для смысловой проверки; не готовое решение приложения",
+  "facts": {
+    "regionCount": 1,
+    "coveredPixels": 4,
+    "unchangedPixels": 12
+  }
+}

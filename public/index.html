@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101923">
+  <title>FileLab · Закрытие областей</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap brand"><span class="mark" aria-hidden="true">▦</span> FileLab <span class="course">ОСБС · тема 06</span></div>
+  </header>
+  <main class="wrap">
+    <h1>Закрытие областей изображения</h1>
+    <p class="intro">Загрузите PNG и список прямоугольников. Сервис закрасит указанные области чёрным и посчитает площадь их объединения.</p>
+    <div class="columns">
+      <section class="panel" aria-labelledby="create-title">
+        <h2 id="create-title">Новое задание</h2>
+        <form id="upload">
+          <label for="source">Изображение PNG</label>
+          <input id="source" name="files" type="file" accept=".png,image/png" required aria-describedby="png-hint">
+          <p id="png-hint" class="muted">RGB, до 4096 × 4096 пикселей и 10 МиБ.</p>
+          <label for="regions">Список областей JSON</label>
+          <input id="regions" name="files" type="file" accept=".json,application/json" required aria-describedby="json-hint">
+          <p id="json-hint" class="muted">Массив объектов с полями x, y, width, height. До 1 МиБ.</p>
+          <button type="submit">Закрыть области</button>
+        </form>
+        <p id="feedback" role="status" class="feedback"></p>
+      </section>
+      <section class="panel" aria-labelledby="jobs-title">
+        <div class="section-head">
+          <h2 id="jobs-title">Задания</h2>
+          <button class="secondary" id="reload" type="button">Обновить</button>
+        </div>
+        <form id="search" class="search">
+          <label for="job-id">Найти по номеру</label>
+          <div class="search-row">
+            <input id="job-id" type="text" maxlength="128" placeholder="Номер задания" required>
+            <button type="submit" class="secondary">Найти</button>
+          </div>
+        </form>
+        <p id="list-feedback" class="muted" role="status"></p>
+        <div id="jobs"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

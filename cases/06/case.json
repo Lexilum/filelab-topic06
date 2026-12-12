@@ -1,0 +1,11 @@
+{
+  "code": "06",
+  "variant": 6,
+  "params": {},
+  "files": [
+    "../../fixtures/06/source.png",
+    "../../fixtures/06/regions.json"
+  ],
+  "negativeFiles": [],
+  "additionalFiles": []
+}

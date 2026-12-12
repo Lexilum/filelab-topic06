@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-12T11:02:39.008Z",
+  "url": "http://127.0.0.1:18067",
+  "id": "186860f1-318e-4024-a93c-7e6b8edb31cf",
+  "result": "passed",
+  "browser": "Microsoft Edge",
+  "browserVersion": "158.0.4370.61",
+  "report": {
+    "regionCount": 1,
+    "coveredPixels": 4,
+    "unchangedPixels": 12,
+    "width": 4,
+    "height": 4
+  },
+  "actions": [
+    "two inputs",
+    "preview",
+    "both downloads",
+    "refresh",
+    "mobile viewport"
+  ]
+}
