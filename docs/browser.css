@@ -1,0 +1,13 @@
+#form button + button { margin-top: 0.65rem; }
+#results img {
+  display: block;
+  width: min(100%, 12rem);
+  max-height: 16rem;
+  object-fit: contain;
+  image-rendering: pixelated;
+  margin-bottom: 0.8rem;
+  border: 1px solid #d5dddd;
+  border-radius: 0.35rem;
+}
+#results a { display: block; width: fit-content; margin-block: 0.35rem; }
+.sources { margin-block: 1.15rem; }

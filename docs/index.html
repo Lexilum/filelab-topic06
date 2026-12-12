@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru" data-topic="06" data-example="source.png">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FileLab 06 — Закрытие областей изображения</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="browser.css">
+  <script src="browser.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap brand">FileLab <span class="course">ОСБС, тема 06</span></div>
+  </header>
+  <main class="wrap">
+    <h1>Закрытие областей изображения</h1>
+    <p class="intro">Загрузите PNG и координаты прямоугольников в JSON или возьмите готовый пример.</p>
+    <div class="columns">
+      <section class="panel" aria-labelledby="input-title">
+        <h2 id="input-title">Входные файлы</h2>
+        <form id="form">
+          <label for="image">Изображение PNG</label>
+          <input id="image" type="file" accept=".png,image/png" required>
+          <label for="regions">Список областей JSON</label><input id="regions" type="file" accept=".json,application/json" required>
+          <button type="submit">Обработать</button>
+          <button type="button" class="secondary" id="example">Запустить пример</button>
+        </form>
+        <p class="muted">Файлы обрабатываются в браузере. При первом запуске загружается Python.</p>
+      </section>
+      <section class="panel" aria-labelledby="results-title" aria-busy="false" id="out">
+        <h2 id="results-title">Результат</h2>
+        <p id="status" role="status">Запустите пример или выберите свои файлы.</p>
+        <div id="results"></div>
+      </section>
+    </div>
+    <p class="sources"><a href="https://github.com/Lexilum/filelab-topic06">Исходники и инструкция для Ubuntu</a></p>
+  </main>
+</body>
+</html>
